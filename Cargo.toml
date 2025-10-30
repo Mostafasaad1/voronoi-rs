@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "voronoi_cvt_gui",
+    "voronoi_nn_search", 
+    "voronoi_pathfinding",
+    "voronoi_stippling",
+    "voronoi_texture_synthesis",
+    "voronoi_treemap"
+]
+resolver = "2"
