@@ -1,0 +1,28 @@
+# Ignore Rust build output
+/target/
+
+# Ignore VS Code settings
+.vscode/
+
+# Temp files
+/temp_dir/
+.DS_Store
+
+# IntelliJ/IDEA
+.idea/
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Compiled artifacts
+**/*.rmeta
+ign_backup
+target
+temp_dir
